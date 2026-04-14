@@ -14,7 +14,7 @@ const pillars = [
   {
     icon: Landmark,
     title: "Good Governance",
-    desc: "Transparent, accountable leadership that puts Langtang South first in every decision at the Senate.",
+    desc: "Transparent, accountable leadership that puts Plateau South first in every decision at the Senate.",
   },
   {
     icon: Stethoscope,
@@ -61,7 +61,7 @@ export default function ManifestoSnapshot() {
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-[#1a1a2e] mt-3 leading-tight">
             A Clear Vision for{" "}
-            <span className="text-[#1a7a3c]">Langtang South</span>
+            <span className="text-[#1a7a3c]">Plateau South</span>
           </h2>
           <p className="text-[#5a5a6e] mt-4 max-w-xl mx-auto text-base leading-relaxed">
             Chief Dr Nanzing N. Nden is committed to delivering real, measurable

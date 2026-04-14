@@ -43,7 +43,7 @@ export default function Navbar() {
               Chief Dr Nanzing N Nden
             </span>
             <span className="text-[10px] text-[#1a7a3c] uppercase tracking-widest">
-              Langtang South · Senate 2027
+              Plateau South · Senate 2027
             </span>
           </div>
         </Link>

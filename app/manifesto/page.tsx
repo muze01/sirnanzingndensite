@@ -4,7 +4,7 @@ export default function ManifestoPage() {
       <h1 className="text-4xl font-bold text-[#1a7a3c] mb-6">Our Manifesto</h1>
 
       <p className="text-lg text-gray-700 mb-8">
-        A clear plan for transforming Langtang South.
+        A clear plan for transforming Plateau South.
       </p>
 
       <div className="space-y-6">

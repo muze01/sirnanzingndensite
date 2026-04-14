@@ -14,7 +14,7 @@ const fadeUp = (delay = 0) => ({
 const stats = [
   { value: "35+", label: "Years of Service" },
   { value: "15+", label: "Community Projects" },
-  { value: "1", label: "Vision for Langtang" },
+  { value: "1", label: "Vision for Plateau South" },
 ];
 
 export default function Hero() {
@@ -32,7 +32,7 @@ export default function Hero() {
           <motion.div {...fadeUp(0)} className="flex items-center gap-2 w-fit">
             <Star size={14} className="text-[#c9a84c]" fill="#c9a84c" />
             <span className="text-xs font-semibold uppercase tracking-widest text-[#1a7a3c]">
-              APC · Langtang South Senatorial District
+              APC · Plateau South Senatorial District
             </span>
           </motion.div>
 
@@ -50,7 +50,7 @@ export default function Hero() {
             {...fadeUp(0.3)}
             className="text-[#3a3a4e] text-lg md:text-xl font-medium max-w-md leading-relaxed"
           >
-            "Rooted in the People, Rising for Plateau — A New Dawn for Langtang
+            "Rooted in the People, Rising for Plateau South — A New Dawn for Plateau
             South."
           </motion.p>
 
@@ -112,7 +112,7 @@ export default function Hero() {
                 Chief Dr Nanzing N. Nden
               </p>
               <p className="text-[#1a7a3c] text-xs font-medium">
-                Senatorial Aspirant · Langtang South
+                Senatorial Aspirant · Plateau South
               </p>
             </div> */}
           </div>

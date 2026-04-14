@@ -6,7 +6,7 @@ export default function SupportPage() {
       </h1>
 
       <p className="text-lg text-gray-700 mb-8">
-        Join us in building a better future for Langtang South.
+        Join us in building a better future for Plateau South.
       </p>
 
       <div className="flex flex-col md:flex-row gap-4 justify-center">
