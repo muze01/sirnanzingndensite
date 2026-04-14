@@ -51,12 +51,12 @@ export default function Footer() {
                 Chief Dr Nanzing N. Nden
               </span>
               <span className="text-[10px] text-[#1a7a3c] uppercase tracking-widest">
-                Langtang South · 2027
+                Plateau South · 2027
               </span>
             </div>
           </div>
           <p className="text-white/50 text-sm leading-relaxed">
-            Rooted in the people. Rising for Plateau. A new dawn for Langtang
+            Rooted in the people. Rising for Plateau South. A new dawn for Plateau
             South.
           </p>
           {/* Socials */}
@@ -139,7 +139,7 @@ export default function Footer() {
             rights reserved.
           </p>
           <p>
-            APC · All Progressives Congress · Langtang South Senatorial District
+            APC · All Progressives Congress · Plateau South Senatorial District
           </p>
         </div>
       </div>
